@@ -4,7 +4,7 @@
 
 One line, at most 160 characters: the funniest excuse for calling in sick to work, judged head-to-head.
 
-Bounty: https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82
+Bounty: [make.fun bounty page](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82)
 
 ## How it works
 
